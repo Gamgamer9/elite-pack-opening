@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Elite Pack Opening</title>
+  <style>
+    :root{
+      --bg1:#061427;
+      --bg2:#0a2342;
+      --card:#0d1f36;
+      --gold:#f6c644;
+      --gold2:#ffd966;
+      --text:#f4f7fb;
+      --muted:#c8d3e2;
+      --line:rgba(246,198,68,.8);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: Arial, Helvetica, sans-serif;
+      color:var(--text);
+      background: linear-gradient(180deg, var(--bg2), var(--bg1));
+      min-height:100vh;
+    }
+    .wrap{
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 28px 18px 40px;
+      text-align:center;
+    }
+    .logo{
+      width: 170px;
+      max-width: 60%;
+      display:block;
+      margin: 0 auto 14px;
+      filter: drop-shadow(0 8px 18px rgba(0,0,0,.35));
+      border-radius: 16px;
+    }
+    h1{
+      margin: 6px 0 8px;
+      color: var(--gold);
+      font-size: 2.1rem;
+      line-height: 1.05;
+      letter-spacing: .5px;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+    .subtitle{
+      margin: 0 auto 26px;
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 560px;
+    }
+    .grid{
+      display:grid;
+      gap:16px;
+      margin: 10px 0 26px;
+    }
+    .card{
+      background: rgba(13,31,54,.92);
+      border: 2px solid var(--line);
+      border-radius: 18px;
+      padding: 22px 18px;
+      box-shadow: 0 10px 24px rgba(0,0,0,.18);
+    }
+    .price{
+      font-size: 2rem;
+      font-weight: 800;
+      color: white;
+      margin-bottom: 8px;
+    }
+    .packname{
+      color: var(--gold2);
+      font-weight: 700;
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+    .desc{
+      color: var(--muted);
+      font-size: 1rem;
+      line-height: 1.45;
+    }
+    .section{
+      background: rgba(7,19,35,.55);
+      border:1px solid rgba(255,255,255,.08);
+      border-radius: 18px;
+      padding: 22px 18px;
+      margin-top: 10px;
+    }
+    h2{
+      margin:0 0 12px;
+      font-size: 1.6rem;
+      color:white;
+    }
+    .bullets{
+      margin: 0 auto 14px;
+      padding:0;
+      list-style:none;
+      max-width: 520px;
+      color: var(--muted);
+      line-height:1.6;
+    }
+    .emailbox{
+      display:inline-block;
+      margin-top: 8px;
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: #132947;
+      border:1px solid rgba(255,255,255,.1);
+      font-weight: 700;
+      color: white;
+      word-break: break-word;
+    }
+    .footer{
+      margin-top: 24px;
+      color:#9eb1c9;
+      font-size:.95rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <img class="logo" src="logo.png" alt="The Elite Pack Opening logo">
+    <h1>The Elite Pack Opening</h1>
+    <p class="subtitle">Mystery Pokemon packs with fun odds, clean packaging, and limited guaranteed-hit packs.</p>
+
+    <div class="grid">
+      <div class="card">
+        <div class="price">$4</div>
+        <div class="packname">Chance Pack</div>
+        <div class="desc">A fun mystery pack with a chance to get something big.</div>
+      </div>
+
+      <div class="card">
+        <div class="price">$6</div>
+        <div class="packname">Guaranteed Hit Pack</div>
+        <div class="desc">Includes a guaranteed hit card while supplies last.</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>How to Order</h2>
+      <ul class="bullets">
+        <li>Email me with the pack you want.</li>
+        <li>I will reply and bring it the next day.</li>
+        <li>Limited packs available.</li>
+      </ul>
+      <div class="emailbox">gtdinsdale@gmail.com</div>
+    </div>
+
+    <div class="footer">Thanks for checking out The Elite Pack Opening.</div>
+  </div>
+</body>
+</html>
